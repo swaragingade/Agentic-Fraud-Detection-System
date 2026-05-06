@@ -1,0 +1,13 @@
+kafka-python==2.0.2
+google-generativeai
+python-dotenv==1.0.0
+Faker==20.1.0
+colorama==0.4.6
+# Kafka Streams (KTable + Velocity Windows)
+faust-streaming==0.10.19
+# RocksDB for KTable state store
+rocksdict
+# Dashboard and HTTP
+flask==3.0.0
+flask-cors
+requests==2.31.0
